@@ -1,6 +1,4 @@
-## Welcome to the OTCE ICO GENERATOR wiki!
-
-# ICO GENERATOR 2.0.0 PLATFORM - OVERVIEW
+## ICO GENERATOR 2.0.0 PLATFORM - WIKI
 
 For a live demo, see https://otcexchange.info. This simple app allows anyone with an Ethereum account and some Ether to deploy their own crowdsale contract with no coding knowledge. The user only enters some basic information such as their token name and symbol, and their crowdsale contract is deployed on the [Ethereum network](https://www.ethereum.org/).
 
