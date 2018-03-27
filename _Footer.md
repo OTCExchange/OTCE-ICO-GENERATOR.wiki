@@ -1,1 +1,1 @@
-©2018 OTC Exchange, Inc. | [contact](mailto:otcexchange@gmail.com) | [projects](https://otcexchange.company/projects) | [https://t.me/otcexchange](telegram) | [facebook](https://www.facebook.com/otcexchange/) | [github](https://github.com/otcexchange)
+©2018 [OTC Exchange, Inc.](https://otcexchange.company) | [contact](mailto:otcexchange@gmail.com) | [projects](https://otcexchange.company/projects) | [https://t.me/otcexchange](telegram) | [facebook](https://www.facebook.com/otcexchange/) | [github](https://github.com/otcexchange)
